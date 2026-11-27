@@ -1,0 +1,9 @@
+# secrets — never commit
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# not part of this project (local DSH sharing infra)
+dsh-share/
